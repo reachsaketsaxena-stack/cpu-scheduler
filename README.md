@@ -2,6 +2,10 @@
 
 Compares FCFS, SJF (non-preemptive), Priority (non-preemptive) and Round Robin on the same set of processes. Standard C++17, no platform-specific headers. The queues and the min-heap are hand-written on raw arrays (no `std::queue`, `std::priority_queue` or `std::vector`).
 
+preemptive: the task at hand can run dynamically i.e it can work on a task uptill the quant time alloted. this decreases the avg waiting time.
+
+non preemptive: the task at hand has to be completed fully once started no matter the burst time. this increases the avg waiting time
+
 ## Compile
 
 Windows (MinGW g++) or Linux:
